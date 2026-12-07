@@ -13,7 +13,10 @@ class vertex{
     public:
         vertex();
 
-        vertex(string ver); //constructor for creating unique vertex for each instance of class
+        vertex(const string& ver); //constructor for creating unique vertex for each instance of class
+
+        vertex(const vertex& other);            // copy constructor (keeps count correct)
+        vertex& operator=(const vertex& other); // copy assignment (count unchanged)
 
         ~vertex(); //destructor
 
