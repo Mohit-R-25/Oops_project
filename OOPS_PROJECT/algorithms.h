@@ -10,6 +10,6 @@ using namespace std;
 void BFS(const graph& g, const string& start);
 void DFS(const graph& g, const string& start);
 void Dijkstra(const graph& g, const string& start);
-void Prim(const undirectedgraph& g, const string& start); // MST is only defined for undirected graphs
+void Prim(const graph& g, const string& start); // MST is only defined for undirected graphs
 
 #endif
