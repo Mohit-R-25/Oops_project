@@ -11,7 +11,7 @@ class edge{
         int weight; //weight of the edge object just created(can be any integer)
 
     public:
-        edge(vertex source, vertex dest, int weight = 1); //constructor with a default value for weight as 1
+        edge(const vertex& source, const vertex& dest, int weight = 1); //constructor with a default value for weight as 1
 
         ~edge();  //destructor
 
