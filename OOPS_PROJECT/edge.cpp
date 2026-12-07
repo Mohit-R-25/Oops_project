@@ -1,10 +1,9 @@
 #include "edge.h"
 using namespace std;
 
-edge::edge(vertex source, vertex dest, int weight){
-	this->source = source;
-	this->dest = dest;
-	this->weight = weight;
+edge::edge(const vertex& source, const vertex& dest, int weight)
+	: source(source), dest(dest), weight(weight)
+{
 }
 
 edge::~edge(){}
