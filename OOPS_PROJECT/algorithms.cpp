@@ -156,7 +156,7 @@ void Dijkstra(const graph& g, const string& start)
 
 // ---------------- PRIM'S ALGORITHM ----------------
 
-void Prim(const undirectedgraph& g, const string& start)
+void Prim(const graph& g, const string& start)
 {
     int n = g.get_vertex_count();
     int start_index = g.find_vertex(start);
