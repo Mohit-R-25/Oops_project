@@ -4,15 +4,28 @@ using namespace std;
 int vertex::count = 0;
 
 //Default Constructor when label is not known
-vertex::vertex(){
-	ver = "";
+vertex::vertex() : ver("")
+{
 	count++;
 }
 
 //Parameterised Constructor when label is known
-vertex::vertex(string ver){
-	this->ver = ver;
+vertex::vertex(const string& ver) : ver(ver)
+{
 	count++;
+}
+
+//Copy constructor: a new object exists, so count must go up
+vertex::vertex(const vertex& other) : ver(other.ver)
+{
+	count++;
+}
+
+//Copy assignment: no new object is created, so count does not change
+vertex& vertex::operator=(const vertex& other)
+{
+	ver = other.ver;
+	return *this;
 }
 
 vertex::~vertex(){
